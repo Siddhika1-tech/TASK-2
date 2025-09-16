@@ -1,0 +1,34 @@
+body{
+    background-color: black;
+    color:whitesmoke;
+    background-image:url(https://static.vecteezy.com/system/resources/previews/002/295/452/non_2x/background-of-scientific-and-technological-system-for-calculating-complex-data-vector.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    text-align: center;   
+}
+h1{
+    font-size: 55px;
+}
+input[value="="]{
+    background-color: skyblue;
+}
+input[value="AC"]{
+    background-color: rgb(128, 128, 207);
+}  
+input{
+    width: 75px;
+    height: 55px;
+    font-size: 25px;
+    border-radius:10px;
+    text-align: center;
+    border-width: 5px;
+}
+:hover.btn{
+    background-color: gray;
+    cursor:pointer;
+}
+
+
+    
+
